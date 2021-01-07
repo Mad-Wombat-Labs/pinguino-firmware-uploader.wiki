@@ -1,0 +1,157 @@
+#+Title: Installing the Pinguino Firmware Uploader
+* Windows
+
+Since windows is a nightmare to do anything on, and the chief cause of
+this project, step-by-step instructions are provided.
+
+** Download
+
+First, download the ~Installer.exe~:
+
+[[/img/download1.jpg]]
+
+If you are using edge (or possibly on other browsers), Windows will
+try to prevent you from actually using the file you downloaded.  First
+you need to tell it to keep the file:
+
+[[/img/download2.jpg]]
+
+which will take you to your downloads, with another popup:
+
+[[/img/download3.jpg]]
+
+Which apparently has no way of keeping the file. But if you click
+‘show more’, you can beg windows to ‘keep anyway’:
+
+[[/img/download4.jpg]]
+
+and then you can try to open the file:
+
+[[/img/download5.jpg]]
+
+except windows won’t open it:
+
+[[/img/download6.jpg]]
+
+But if you click ‘more info’, there is /another/ option to beg windows
+to keep the file:
+
+[[/img/download7.jpg]]
+
+so click ‘run anway’.
+
+If you used Chrome or the like, this _might_ not have all happened,
+but I haven’t tested.
+
+** Install
+
+Wait for yet another security scan to run.  If an antivirus tries to
+stop you running it, look for an ‘allow’ or ‘run anyway’ option.  Then
+you need to give admin priviliges:
+
+[[/img/run1.jpg]]
+
+so hit ‘yes’.  Select a language:
+
+[[/img/run2.jpg]]
+
+click ‘next’ past the default installer start:
+
+[[/img/run3.jpg]]
+
+accept the license (GPL):
+
+[[/img/run4.jpg]]
+
+and the disclaimer:
+
+[[/img/run5.jpg]]
+
+then there’s a custom welcome page, which just says that we’re going
+to install the installer and, optionally, the usb drivers.
+
+[[/img/run6.jpg]]
+
+The default installation folder is fine:
+
+[[/img/run7.jpg]]
+
+And then it asks if we want to install drivers.  If this is the first
+install, press ‘yes’:
+
+[[/img/run8.jpg]]
+
+and then either plug the hardware in and put it in firmware upload
+mode, or copy/paste or write down the vendor/product id.  For hardware
+I (John) have produced, you can put it in firmware mode by pressing a
+small button on the side of the USB socket with a pin or bent
+paperclip:
+
+[[/img/poke.jpg]]
+ 
+other hardware may vary.  Either way round get everything ready, then
+press OK:
+
+[[/img/run9.jpg]]
+
+Click ‘next’ when the driver installer comes up:
+
+[[/img/drivers1.jpg]]
+
+Then select your device if it’s plugged in (it might show ‘P8’ rather
+than ‘Pinguino’):
+
+[[/img/drivers2.jpg]]
+
+Alternatively, you can just fill in the vendor and product ID on this
+page.  Note that you need to know if you have an 8 or 32-bit
+Pinguino.  Hardware I (John) have built uses 8-bit Pinguinos.
+
+[[/img/drivers3.jpg]]
+
+Press next and save the driver file produced somewhere (anywhere, and
+you can delete it later, as manual installations don’t seem to work
+any more):
+
+[[/img/drivers4.jpg]]
+
+Then click on ‘Install Now’, which seems to be the only way to install
+the drivers:
+
+[[/img/drivers5.jpg]]
+
+and wait a long time, presumably for some security scan or other:
+
+[[/img/drivers6.jpg]]
+
+until it has finished:
+
+[[/img/drivers7.jpg]]
+
+And everything is finished:
+
+[[/img/end1.jpg]]
+
+Select ‘Start Pinguino Firmware Uploader’:
+
+[[/img/end2.jpg]]
+
+and it will load! (The cmd prompt might be dropped in a future
+release, but for now it lets us display any errors whilst running.
+Just ignore it and use the small window).
+
+[[/img/running.jpg]]
+
+** Using the uploader.
+
+First you need to set the type of Pinguino in the drop down list on
+the top of the window.  This defaults to ‘Pinguino 4550’, which is
+what hardware I (John) have built uses.
+
+Then click on ‘Load Firmware’ and open the firmware file you obtained
+elsewhere.  (It should be a .hex file.)
+
+Then click ‘Upload firmware’, and hopefully everything should work.
+
+* Other platforms
+Use the python script; install python then run it.  Use pip to install dependencies.
