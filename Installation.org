@@ -8,35 +8,35 @@ this project, step-by-step instructions are provided.
 
 First, download the ~Installer.exe~:
 
-[[img/download1.jpg]]
+[[img/download1.png.jpg]]
 
 If you are using edge (or possibly on other browsers), Windows will
 try to prevent you from actually using the file you downloaded.  First
 you need to tell it to keep the file:
 
-[[/img/download2.jpg]]
+[[/img/download2.png.jpg]]
 
 which will take you to your downloads, with another popup:
 
-[[/img/download3.jpg]]
+[[/img/download3.png.jpg]]
 
 Which apparently has no way of keeping the file. But if you click
 ‘show more’, you can beg windows to ‘keep anyway’:
 
-[[/img/download4.jpg]]
+[[/img/download4.png.jpg]]
 
 and then you can try to open the file:
 
-[[/img/download5.jpg]]
+[[/img/download5.png.jpg]]
 
 except windows won’t open it:
 
-[[/img/download6.jpg]]
+[[/img/download6.png.jpg]]
 
 But if you click ‘more info’, there is /another/ option to beg windows
 to keep the file:
 
-[[/img/download7.jpg]]
+[[/img/download7.png.jpg]]
 
 so click ‘run anway’.
 
@@ -49,37 +49,37 @@ Wait for yet another security scan to run.  If an antivirus tries to
 stop you running it, look for an ‘allow’ or ‘run anyway’ option.  Then
 you need to give admin priviliges:
 
-[[/img/run1.jpg]]
+[[/img/run1.png.jpg]]
 
 so hit ‘yes’.  Select a language:
 
-[[/img/run2.jpg]]
+[[/img/run2.png.jpg]]
 
 click ‘next’ past the default installer start:
 
-[[/img/run3.jpg]]
+[[/img/run3.png.jpg]]
 
 accept the license (GPL):
 
-[[/img/run4.jpg]]
+[[/img/run4.png.jpg]]
 
 and the disclaimer:
 
-[[/img/run5.jpg]]
+[[/img/run5.png.jpg]]
 
 then there’s a custom welcome page, which just says that we’re going
 to install the installer and, optionally, the usb drivers.
 
-[[/img/run6.jpg]]
+[[/img/run6.png.jpg]]
 
 The default installation folder is fine:
 
-[[/img/run7.jpg]]
+[[/img/run7.png.jpg]]
 
 And then it asks if we want to install drivers.  If this is the first
 install, press ‘yes’:
 
-[[/img/run8.jpg]]
+[[/img/run8.png.jpg]]
 
 and then either plug the hardware in and put it in firmware upload
 mode, or copy/paste or write down the vendor/product id.  For hardware
@@ -92,55 +92,55 @@ paperclip:
 other hardware may vary.  Either way round get everything ready, then
 press OK:
 
-[[/img/run9.jpg]]
+[[/img/run9.png.jpg]]
 
 Click ‘next’ when the driver installer comes up:
 
-[[/img/drivers1.jpg]]
+[[/img/drivers1.png.jpg]]
 
 Then select your device if it’s plugged in (it might show ‘P8’ rather
 than ‘Pinguino’):
 
-[[/img/drivers2.jpg]]
+[[/img/drivers2.png.jpg]]
 
 Alternatively, you can just fill in the vendor and product ID on this
 page.  Note that you need to know if you have an 8 or 32-bit
 Pinguino.  Hardware I (John) have built uses 8-bit Pinguinos.
 
-[[/img/drivers3.jpg]]
+[[/img/drivers3.png.jpg]]
 
 Press next and save the driver file produced somewhere (anywhere, and
 you can delete it later, as manual installations don’t seem to work
 any more):
 
-[[/img/drivers4.jpg]]
+[[/img/drivers4.png.jpg]]
 
 Then click on ‘Install Now’, which seems to be the only way to install
 the drivers:
 
-[[/img/drivers5.jpg]]
+[[/img/drivers5.png.jpg]]
 
 and wait a long time, presumably for some security scan or other:
 
-[[/img/drivers6.jpg]]
+[[/img/drivers6.png.jpg]]
 
 until it has finished:
 
-[[/img/drivers7.jpg]]
+[[/img/drivers7.png.jpg]]
 
 And everything is finished:
 
-[[/img/end1.jpg]]
+[[/img/end1.png.jpg]]
 
 Select ‘Start Pinguino Firmware Uploader’:
 
-[[/img/end2.jpg]]
+[[/img/end2.png.jpg]]
 
 and it will load! (The cmd prompt might be dropped in a future
 release, but for now it lets us display any errors whilst running.
 Just ignore it and use the small window).
 
-[[/img/running.jpg]]
+[[/img/running.png.jpg]]
 
 ** Using the uploader.
 
