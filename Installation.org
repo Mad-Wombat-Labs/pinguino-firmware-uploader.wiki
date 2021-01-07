@@ -1,4 +1,4 @@
-#+Title: Installing the Pinguino Firmware Uploader
+[[img/download1.jpg]]#+Title: Installing the Pinguino Firmware Uploader
 * Windows
 
 Since windows is a nightmare to do anything on, and the chief cause of
