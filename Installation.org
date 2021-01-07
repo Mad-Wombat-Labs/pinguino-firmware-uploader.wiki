@@ -8,7 +8,7 @@ this project, step-by-step instructions are provided.
 
 First, download the ~Installer.exe~:
 
-[[/img/download1.jpg]]
+[[img/download1.jpg]]
 
 If you are using edge (or possibly on other browsers), Windows will
 try to prevent you from actually using the file you downloaded.  First
